@@ -1,0 +1,5 @@
+#!/bin/bash
+set -euo pipefail
+repo=$(dirname "$(dirname "$(realpath "$0")")")
+cd "$repo"
+exec /usr/bin/python3 -B -m recorder "$@"

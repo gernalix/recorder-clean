@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Recorder – Intervalli
+Comment=Ricerca ed estrazione delle registrazioni Google Recorder
+Exec=recorder gui
+Icon=audio-x-generic
+Terminal=false
+Categories=AudioVideo;Audio;

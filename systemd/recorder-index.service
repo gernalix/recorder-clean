@@ -1,0 +1,9 @@
+[Unit]
+Description=Google Recorder metadata index (authenticated Chrome)
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/recorder/browser.env
+ExecStart=/usr/bin/env %h/.local/bin/recorder sync
+UMask=0077
+TimeoutStartSec=480
